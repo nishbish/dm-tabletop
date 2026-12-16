@@ -16,7 +16,7 @@
     "@playwright/test": "^1.64.1",
     "material-icons": "^1.13.14",
     "three": "^0.186.1",
-    "vite": "^8.3.4"
+    "vite": "^8.4.4"
   },
   "description": "Three.js viewer for the 3D tabletop. Talks protocol v2 of tabletop-server.",
   "module": "dist/tabletop-client.js",
